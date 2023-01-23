@@ -5,4 +5,5 @@
 
 `docker build PATH_TO_DOCKERFILE` создание image из Dockerfile
 
+`docker inspect` информация о переменных окружения (запуск docker run -e ROCKET_SIZE=test контейнер)
  
