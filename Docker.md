@@ -47,5 +47,6 @@ IP докер-контенера мы узнаем из docker inspect. Из doc
 
 Docker-volume
 монтирование внешняя папка:внутренняя папка
+`docker run -v путь_на_хосте:путь_в_контейнере ID_image`
 
 `docker inspect ID_container` инфо о состоянии контейнера
